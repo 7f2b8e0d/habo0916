@@ -1,4 +1,3 @@
-import { PRODUCTS } from "./products.js";
 import { whatsappHref } from "./contacts.js";
 import {
   applyLanguage,
@@ -8,7 +7,7 @@ import {
   resolveLanguage,
   translate,
 } from "./i18n.js";
-import { mountCatalog } from "./catalog.js";
+import { mountCatalog } from "./catalog.js?v=9";
 
 /**
  * 给页上的 WhatsApp 入口写上当前语言的预填消息。
@@ -32,7 +31,6 @@ function boot() {
   fillLanguageSelect(select);
   applyLanguage(initial);
   refreshContactLinks(initial);
-  document.querySelector("#model-total").textContent = String(PRODUCTS.length);
   document.querySelector("#year").textContent = String(new Date().getFullYear());
 
   const catalog = mountCatalog();
@@ -40,9 +38,6 @@ function boot() {
   onLanguageChange((lang) => {
     refreshContactLinks(lang);
     catalog.refresh();
-  });
-  document.querySelector("#browse").addEventListener("click", () => {
-    window.setTimeout(() => document.querySelector("#model-search").focus(), 0);
   });
 }
 

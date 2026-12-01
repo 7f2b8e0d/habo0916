@@ -1,5 +1,5 @@
 import { PRODUCTS, imageSrc } from "./products.js";
-import { CONTACTS, whatsappHref } from "./contacts.js";
+import { rememberedContact, whatsappHref } from "./contacts.js?v=icon";
 import { translate } from "./i18n.js";
 
 /** 一页展示的型号数。62 个型号大约六页，翻页比一次铺开更容易找。 */
@@ -27,11 +27,28 @@ function kindLabel(product, lang) {
 }
 
 /**
- * 按型号字母序排列，同一编号只出现一次。
+ * 目录分组。0445 开头的喷油器在最前，接着是 16600、23670，其余喷油器按型号，喷油泵放最后。
+ * @param {{model: string, kind: string}} product 产品
+ * @returns {number} 分组序号，越小越靠前
+ */
+function catalogGroup(product) {
+  if (product.kind === "pump") return 4;
+  if (product.model.startsWith("0445")) return 0;
+  if (product.model.startsWith("16600")) return 1;
+  if (product.model.startsWith("23670")) return 2;
+  return 3;
+}
+
+/**
+ * 按销售分组排列目录。同一组内按型号文本顺序。
  * @returns {Array<{model: string, kind: string, mark?: string}>} 排好序的目录
  */
 function orderedProducts() {
-  return [...PRODUCTS].sort((a, b) => a.model.localeCompare(b.model, "en", { sensitivity: "base" }));
+  return [...PRODUCTS].sort((a, b) => {
+    const groupDelta = catalogGroup(a) - catalogGroup(b);
+    if (groupDelta !== 0) return groupDelta;
+    return a.model.localeCompare(b.model, "en", { sensitivity: "base" });
+  });
 }
 
 /**
@@ -72,8 +89,23 @@ export function mountCatalog() {
   const products = orderedProducts();
   const state = { query: "", kind: "all", page: 1, opened: "" };
 
-  /**
-   * 把一个型号画成可打开的卡片。
+/**
+ * 产品图左上角的品牌标志。不进读屏，型号文字已经说明这是哪一件。
+ * @returns {HTMLSpanElement} 左上角的标志
+ */
+function createLogoMark() {
+  const frame = document.createElement("span");
+  frame.className = "photo-mark";
+  frame.setAttribute("aria-hidden", "true");
+  const logo = document.createElement("img");
+  logo.src = "images/logo.png";
+  logo.alt = "";
+  frame.append(logo);
+  return frame;
+}
+
+/**
+ * 把一个型号画成可打开的卡片。
    * @param {{model: string, kind: string, mark?: string}} product 产品
    * @param {string} lang 语言代码
    * @returns {HTMLButtonElement} 卡片按钮
@@ -88,12 +120,13 @@ export function mountCatalog() {
     shot.className = "shot";
     shot.dataset.model = product.model;
     const img = document.createElement("img");
+    img.className = "product-photo";
     img.src = imageSrc(product.model);
     img.alt = "";
     img.loading = "lazy";
     img.decoding = "async";
     img.addEventListener("error", () => shot.classList.add("is-missing"));
-    shot.append(img);
+    shot.append(img, createLogoMark());
 
     const kind = document.createElement("span");
     kind.className = "kind";
@@ -165,22 +198,14 @@ export function mountCatalog() {
     nodes.kind.textContent = kindLabel(product, lang);
     nodes.model.textContent = product.model;
     const quote = translate(lang, "quoteMessage", { model: product.model });
-    nodes.links.replaceChildren(
-      ...CONTACTS.map((contact) => {
-        const link = document.createElement("a");
-        link.className = "button wa";
-        link.href = whatsappHref(contact.phone, quote);
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
-        const action = document.createElement("span");
-        action.textContent = translate(lang, "openWhatsapp");
-        const number = document.createElement("b");
-        number.dir = "ltr";
-        number.textContent = contact.display;
-        link.append(action, number);
-        return link;
-      })
-    );
+    const contact = rememberedContact();
+    const link = document.createElement("a");
+    link.className = "wa-mark";
+    link.href = whatsappHref(contact.phone, quote);
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.setAttribute("aria-label", "WhatsApp");
+    nodes.links.replaceChildren(link);
   }
 
   /**

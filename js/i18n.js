@@ -54,7 +54,22 @@ export function translate(lang, key, vars = {}) {
 }
 
 /**
+ * 从元素或其页面上收集 {model}、{kind}。型号保持原文，类别再译一次。
+ * @param {HTMLElement} node 当前节点
+ * @param {string} lang 语言代码
+ * @param {Record<string, string>} [fallback] 页面级变量
+ * @returns {Record<string, string>} 可替换的变量
+ */
+function varsFrom(node, lang, fallback = {}) {
+  const vars = { ...fallback };
+  if (node.dataset.model) vars.model = node.dataset.model;
+  if (node.dataset.kindKey) vars.kind = translate(lang, node.dataset.kindKey);
+  return vars;
+}
+
+/**
  * 把文案写进页面，并设置 html 的 lang 与书写方向。
+ * 带 data-i18n-title 的页面用自己的标题，不回退到旧目录标题。
  * @param {string} lang 语言代码
  * @returns {void}
  */
@@ -63,17 +78,37 @@ export function applyLanguage(lang) {
   const root = document.documentElement;
   root.lang = active;
   root.dir = RTL.has(active) ? "rtl" : "ltr";
-  document.title = translate(active, "metaTitle");
+  const pageVars = varsFrom(root, active);
+  const title = root.dataset.i18nTitle
+    ? translate(active, root.dataset.i18nTitle, pageVars)
+    : translate(active, "metaTitle");
+  document.title = title;
+  if (root.dataset.i18nTitle) {
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.setAttribute("content", title);
+  }
   const description = document.querySelector('meta[name="description"]');
-  if (description) description.setAttribute("content", translate(active, "metaDescription"));
+  if (description) {
+    const text = root.dataset.i18nDescription
+      ? translate(active, root.dataset.i18nDescription, pageVars)
+      : translate(active, "metaDescription");
+    description.setAttribute("content", text);
+    if (root.dataset.i18nDescription) {
+      const og = document.querySelector('meta[property="og:description"]');
+      if (og) og.setAttribute("content", text);
+    }
+  }
   document.querySelectorAll("[data-i18n]").forEach((node) => {
-    node.textContent = translate(active, node.dataset.i18n);
+    node.textContent = translate(active, node.dataset.i18n, varsFrom(node, active, pageVars));
   });
   document.querySelectorAll("[data-i18n-placeholder]").forEach((node) => {
     node.setAttribute("placeholder", translate(active, node.dataset.i18nPlaceholder));
   });
   document.querySelectorAll("[data-i18n-aria]").forEach((node) => {
     node.setAttribute("aria-label", translate(active, node.dataset.i18nAria));
+  });
+  document.querySelectorAll("[data-i18n-alt]").forEach((node) => {
+    node.alt = translate(active, node.dataset.i18nAlt, varsFrom(node, active, pageVars));
   });
   const select = document.querySelector("#language");
   if (select && select.value !== active) select.value = active;

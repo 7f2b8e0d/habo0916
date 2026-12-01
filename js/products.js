@@ -74,5 +74,5 @@ export const PRODUCTS = [
  * @returns {string} 相对图片路径
  */
 export function imageSrc(model) {
-  return `images/products/${model}.jpg`;
+  return `images/products/${model}.jpg?v=tech`;
 }

@@ -3,160 +3,117 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Haonuo | Diesel fuel injectors and injection pumps</title>
-  <meta name="description" content="Haonuo manufactures diesel fuel injectors, injection pumps, and fuel-injection parts. Search by model and inquire on WhatsApp.">
-  <meta name="theme-color" content="#10283f">
-  <link rel="icon" href="images/logo.jpg">
+  <title>INJETRON | Precision in Every Injection</title>
+  <meta name="description" content="Advanced diesel fuel injection solutions. Common rail injectors, diesel fuel injectors, injector nozzles and fuel injection components.">
+  <meta name="theme-color" content="#07111c">
+  <link rel="icon" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@500;700&family=Noto+Sans+Bengali:wght@500;700&family=Noto+Sans+Devanagari:wght@500;700&family=Noto+Sans+JP:wght@500;700&family=Noto+Sans+KR:wght@500;700&family=Noto+Sans+SC:wght@500;700&family=Noto+Sans+Tamil:wght@500;700&family=Noto+Sans+Telugu:wght@500;700&family=Noto+Sans+Thai:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Arabic:wght@500;700&family=Noto+Sans+Bengali:wght@500;700&family=Noto+Sans+Devanagari:wght@500;700&family=Noto+Sans+JP:wght@500;700&family=Noto+Sans+KR:wght@500;700&family=Noto+Sans+SC:wght@500;700&family=Noto+Sans+Tamil:wght@500;700&family=Noto+Sans+Telugu:wght@500;700&family=Noto+Sans+Thai:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/look.css?v=17">
+  <noscript><style>body{visibility:visible}</style></noscript>
 </head>
 <body>
-  <a class="skip" href="#catalog" data-i18n="ctaCatalog">Search models</a>
+  <a class="skip" href="#products" data-i18n="skip">Skip to products</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top">
-        <img src="images/logo.jpg" alt="Haonuo" width="64" height="64">
-        <span>
-          <strong>Haonuo</strong>
-          <small data-i18n="brandLine">Diesel fuel injection</small>
-        </span>
-      </a>
-      <nav class="nav" data-i18n-aria="navLabel" aria-label="Sections">
-        <a href="#catalog" data-i18n="navProducts">Products</a>
-        <a href="#about" data-i18n="navAbout">About</a>
+      <a class="logo" href="index.html"><span aria-hidden="true"></span>INJETRON</a>
+      <nav id="site-nav" class="nav" data-i18n-aria="navLabel" aria-label="Primary">
+        <a href="index.html" aria-current="page" data-i18n="navHome">Home</a>
+        <a href="products/index.html" data-i18n="navProducts">Products</a>
+        <a href="applications.html" data-i18n="navApplications">Applications</a>
+        <a href="quality.html" data-i18n="navQuality">Quality</a>
+        <a href="about.html" data-i18n="navAbout">About Us</a>
         <a href="#contact" data-i18n="navContact">Contact</a>
       </nav>
       <div class="tools">
-        <select id="language" class="lang-select" data-i18n-aria="langLabel" aria-label="Language"></select>
-        <a class="button wa" href="#contact" data-i18n="ctaContact">WhatsApp</a>
+        <select id="language" class="lang-select" data-i18n-aria="languageLabel" aria-label="Language"></select>
+        <a class="search" href="products/index.html#search" data-i18n-aria="searchLabel" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg>
+        </a>
+        <a class="btn" href="https://wa.me/8618503724241?text=Hello%2C%20I%20would%20like%20a%20quotation%20for%20diesel%20fuel%20injection%20parts." data-i18n="quote">Get a Quote</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n="menu">Menu</button>
       </div>
     </div>
   </header>
 
-  <main id="top">
+  <main>
     <section class="hero">
-      <div class="wrap hero-panel">
-        <div>
-          <p class="kicker" data-i18n="heroKicker">Diesel fuel injection parts</p>
-          <h1 data-i18n="heroTitle">Find the injector or the pump by model.</h1>
-          <p class="lead" data-i18n="heroLead">Haonuo manufactures diesel fuel injectors, injection pumps, and the high-pressure parts around them. Search a model, then ask for a quote on WhatsApp.</p>
-          <div class="actions">
-            <a class="button" id="browse" href="#catalog" data-i18n="ctaCatalog">Search models</a>
-            <a class="button ghost" href="#contact" data-i18n="ctaContact">WhatsApp</a>
-          </div>
-          <ul class="stats">
-            <li>
-              <strong id="model-total">62</strong>
-              <span data-i18n="statModels">Models in the catalog</span>
-            </li>
-            <li>
-              <strong>39+</strong>
-              <span data-i18n="statCountries">Countries and regions served</span>
-            </li>
-            <li>
-              <strong data-i18n="statSystemValue">In-house</strong>
-              <span data-i18n="statSystem">Research, production, and inspection</span>
-            </li>
-          </ul>
+      <img class="hero-bg" src="images/home/hero.jpg?v=sharp" alt="" width="1280" height="720">
+      <div class="wrap hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">Diesel Fuel Injection Systems</p>
+        <h1><span data-i18n="homeTitleBefore">PRECISION
+IN EVERY </span><em data-i18n="homeTitleEm">INJECTION.</em></h1>
+        <p class="subhead" data-i18n="subhead">Advanced Diesel Fuel Injection Solutions.</p>
+        <p class="support" data-i18n="support">Engineered for superior performance, our diesel injectors deliver precise fuel control, lower emissions and greater efficiency.</p>
+        <div class="actions">
+          <a class="btn" href="#products" data-i18n="explore">Explore Products</a>
+          <a class="btn ghost" href="#contact" data-i18n="contactUs">Contact Us</a>
         </div>
-        <figure class="hero-photo">
-          <img src="images/products/0445110340.jpg" alt="0445110340" width="900" height="900">
-          <figcaption><span data-i18n="heroPhoto">Shown model</span> <b dir="ltr">0445110340</b></figcaption>
-        </figure>
       </div>
     </section>
 
-    <section class="section" id="catalog">
+    <section class="bar" data-i18n-aria="highlights" aria-label="Highlights">
+      <ul class="wrap">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.2 6.2L20.5 12 14.2 14.8 12 21l-2.2-6.2L3.5 12l6.3-2.8L12 3z"/></svg>
+          <div><strong data-i18n="fact1Title">Precision Engineering</strong><span data-i18n="fact1Sub">Superior Performance</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.2-2.8 7.3-7 9-4.2-1.7-7-4.8-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+          <div><strong data-i18n="fact2Title">Strict Quality Inspection</strong><span data-i18n="fact2Sub">Reliable Quality</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c2.2 2.4 3.2 5 3.2 8s-1 5.6-3.2 8c-2.2-2.4-3.2-5-3.2-8s1-5.6 3.2-8z"/></svg>
+          <div><strong data-i18n="fact3Title">Global Supply Solutions</strong><span data-i18n="fact3Sub">Worldwide Service</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13a8 8 0 0 1 16 0"/><path d="M4 13v4a2 2 0 0 0 2 2h1v-6H6a2 2 0 0 0-2 2zM20 13v4a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2z"/><path d="M12 19v2"/></svg>
+          <div><strong data-i18n="fact4Title">Professional Support</strong><span data-i18n="fact4Sub">Your Trusted Partner</span></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="products" id="products">
       <div class="wrap">
-        <h2 data-i18n="catalogTitle">Model catalog</h2>
-        <div class="toolbar">
-          <form id="search-form" class="search" role="search">
-            <label class="sr-only" for="model-search" data-i18n="searchLabel">Search by model number</label>
-            <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18">
-              <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle>
-              <path d="M16 16l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
-            </svg>
-            <input id="model-search" type="search" name="model" dir="ltr" data-i18n-placeholder="searchPlaceholder" placeholder="Search a model number" autocomplete="off" spellcheck="false" autocapitalize="off" enterkeyhint="search">
-          </form>
-          <div id="filters" class="filters" role="group" data-i18n-aria="filterLabel" aria-label="Filter by part type">
-            <button type="button" class="filter is-on" data-kind="all" aria-pressed="true" data-i18n="filterAll">All</button>
-            <button type="button" class="filter" data-kind="injector" aria-pressed="false" data-i18n="filterInjector">Injectors</button>
-            <button type="button" class="filter" data-kind="pump" aria-pressed="false" data-i18n="filterPump">Injection pumps</button>
-          </div>
-        </div>
-        <p id="result-count" class="result-count" aria-live="polite">62 models</p>
-        <div id="empty" class="empty" hidden>
-          <h3 data-i18n="emptyTitle">No model found</h3>
-          <p data-i18n="emptyLead">Check the number, or send it on WhatsApp and we will look it up.</p>
-        </div>
-        <div id="product-grid" class="grid"></div>
-        <nav id="pager" class="pager" aria-label="Pagination"></nav>
-      </div>
-    </section>
-
-    <section class="section about" id="about">
-      <div class="wrap about-layout">
-        <p class="kicker" data-i18n="aboutKicker">Company profile</p>
-        <div class="about-copy">
-          <h2 data-i18n="aboutTitle">Haonuo Mechanical and Electrical Equipment Co., Ltd.</h2>
-          <p data-i18n="aboutP1">Haonuo Mechanical and Electrical Equipment Co., Ltd. manufactures diesel fuel injection parts, and this is its only business. The range covers fuel injection lines, fuel injection pumps, fuel injectors, delivery pumps, injector nozzles, injector connecting tubes, pump elements, pump conversion parts, and other diesel fuel injection spare parts.</p>
-          <p data-i18n="aboutP2">Years of specialized work have built a complete chain of research, manufacturing, and service in China, centered on the high-pressure fuel injection system of diesel engines. Customers in China and abroad receive an end-to-end solution and direct technical support.</p>
-          <p data-i18n="aboutP3">In the domestic aftermarket the company supplies parts for Weichai, Sinotruk, FAW, Cummins, Yuchai, Shangchai, and others. The same parts ship to more than 39 countries and regions, including Russia, the United States, Canada, Italy, the Czech Republic, Finland, Australia, New Zealand, the United Arab Emirates, Saudi Arabia, the Philippines, Pakistan, Ukraine, Iran, and Iraq.</p>
-          <p data-i18n="aboutP4">The factory has its own research center and a strict quality system. New parts can be developed and produced from your drawings or from an actual sample.</p>
-          <p data-i18n="aboutP5">Visitors are welcome at the factory. The company is looking for long-term cooperation.</p>
+        <p class="label" data-i18n="productsLabel">Our Products</p>
+        <h2><span data-i18n="productsTitleBefore">Precision Components. Reliable </span><em data-i18n="productsTitleEm">Performance.</em></h2>
+        <div class="cards">
+          <a class="card" href="products/injectors.html">
+            <img src="images/home/rail.jpg?v=tech" alt="Common rail injector" data-i18n-alt="cardRail" width="960" height="540">
+            <h3 data-i18n="cardRail">Common Rail Injectors</h3>
+            <span data-i18n="explore">Explore Products</span>
+          </a>
+          <a class="card" href="products/injectors.html">
+            <img src="images/home/injector.jpg?v=tech" alt="Diesel fuel injector" data-i18n-alt="cardInjector" width="960" height="540">
+            <h3 data-i18n="cardInjector">Diesel Fuel Injectors</h3>
+            <span data-i18n="explore">Explore Products</span>
+          </a>
+          <a class="card" href="products/injectors.html">
+            <img src="images/home/nozzles.jpg?v=tech" alt="Injector nozzles" data-i18n-alt="cardNozzles" width="960" height="540">
+            <h3 data-i18n="cardNozzles">Injector Nozzles</h3>
+            <span data-i18n="explore">Explore Products</span>
+          </a>
+          <a class="card" href="products/pumps.html">
+            <img src="images/home/components.jpg?v=tech" alt="Fuel injection components" data-i18n-alt="cardParts" width="960" height="540">
+            <h3 data-i18n="cardParts">Fuel Injection Components</h3>
+            <span data-i18n="explore">Explore Products</span>
+          </a>
         </div>
       </div>
     </section>
 
-    <section class="section" id="contact">
+    <section class="contact" id="contact">
       <div class="wrap">
-        <p class="kicker" data-i18n="contactKicker">WhatsApp</p>
-        <h2 data-i18n="contactTitle">Send a model number. We will quote it.</h2>
-        <p class="lead" data-i18n="contactLead">Two lines are open for price, stock, and technical questions.</p>
-        <div class="contact-grid">
-          <a class="wa-card" data-phone="8618503724241" href="https://wa.me/8618503724241" target="_blank" rel="noopener noreferrer">
-            <span data-i18n="openWhatsapp">WhatsApp</span>
-            <b class="num" dir="ltr">+86 18503724241</b>
-          </a>
-          <a class="wa-card" data-phone="8618611447601" href="https://wa.me/8618611447601" target="_blank" rel="noopener noreferrer">
-            <span data-i18n="openWhatsapp">WhatsApp</span>
-            <b class="num" dir="ltr">+86 18611447601</b>
-          </a>
+        <p class="label" data-i18n="contactLabel">Contact</p>
+        <h2 data-i18n="contactTitle">Talk with us on WhatsApp.</h2>
+        <p data-i18n="contactLead">This site does not store inquiries. Message us on WhatsApp.</p>
+        <div class="phones">
+          <a class="wa-mark" href="https://wa.me/8618503724241?text=Hello%2C%20I%20would%20like%20a%20quotation%20for%20diesel%20fuel%20injection%20parts." aria-label="WhatsApp"></a>
         </div>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p data-i18n="footerLine">Diesel fuel injectors, injection pumps, and fuel-injection spare parts.</p>
-      <p class="rights">© <span id="year">2026</span> <span data-i18n="rightsName">Haonuo Mechanical and Electrical Equipment Co., Ltd.</span></p>
-      <p class="footer-phones">
-        <a dir="ltr" data-phone="8618503724241" href="https://wa.me/8618503724241" target="_blank" rel="noopener noreferrer">+86 18503724241</a>
-        <a dir="ltr" data-phone="8618611447601" href="https://wa.me/8618611447601" target="_blank" rel="noopener noreferrer">+86 18611447601</a>
-      </p>
-    </div>
-  </footer>
-
-  <dialog id="viewer" class="viewer" aria-labelledby="viewer-model">
-    <button type="button" class="icon-close" id="viewer-close" data-i18n-aria="close" aria-label="Close">×</button>
-    <div class="viewer-grid">
-      <img id="viewer-photo" alt="">
-      <div class="viewer-copy">
-        <p id="viewer-kind" class="kicker"></p>
-        <h2 id="viewer-model" dir="ltr"></h2>
-        <p data-i18n="dialogLead">Ask for price, stock, and lead time. Either number can take this model.</p>
-        <div id="viewer-links" class="wa-stack"></div>
-      </div>
-    </div>
-  </dialog>
-
-  <noscript>
-    <style>html body { visibility: visible !important; }</style>
-    <p class="noscript">Search, paging, and language selection on this page use JavaScript. The WhatsApp numbers above still open.</p>
-  </noscript>
-  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/home.js?v=nav"></script>
 </body>
 </html>
