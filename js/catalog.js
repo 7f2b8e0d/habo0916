@@ -21,19 +21,22 @@ function compactModel(value) {
  * @returns {string} 类别文案
  */
 function kindLabel(product, lang) {
-  const base = translate(lang, product.kind === "pump" ? "kindPump" : "kindInjector");
+  const key = product.kind === "pump" ? "kindPump" : product.kind === "nozzle" ? "kindNozzle" : product.kind === "rail" ? "kindRail" : "kindInjector";
+  const base = translate(lang, key);
   if (product.mark === "caterpillar") return `${base} · ${translate(lang, "badgeCat")}`;
   return base;
 }
 
 /**
- * 目录分组。0445 开头的喷油器在最前，接着是 16600、23670，其余喷油器按型号，喷油泵放最后。
+ * 目录分组。0445 开头的喷油器在最前，接着是 16600、23670，其余喷油器按型号，然后是喷油嘴，喷油泵放最后。
  * @param {{model: string, kind: string}} product 产品
  * @returns {number} 分组序号，越小越靠前
  */
 function catalogGroup(product) {
-  if (product.kind === "pump") return 4;
-  if (product.model.startsWith("0445")) return 0;
+  if (product.kind === "pump") return 5;
+  if (product.kind === "nozzle") return 4;
+  if (product.kind === "rail") return 0;
+  if (product.model.startsWith("0445")) return 1;
   if (product.model.startsWith("16600")) return 1;
   if (product.model.startsWith("23670")) return 2;
   return 3;
