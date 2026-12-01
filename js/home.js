@@ -1,5 +1,6 @@
 import { mountWhatsApp } from "./contacts.js?v=lines";
 import { MESSAGES } from "./messages.js";
+import { PAGE_COPY } from "./page-copy.js";
 import { HOME_COPY } from "./home-copy.js";
 import {
   applyLanguage,
@@ -39,6 +40,9 @@ const CHROME = {
   fil: { languageLabel: "Wika", navLabel: "Pangunahing menu", highlights: "Mga tampok", menu: "Menu" },
 };
 
+for (const [code, pack] of Object.entries(PAGE_COPY)) {
+  if (MESSAGES[code]) Object.assign(MESSAGES[code], pack);
+}
 for (const [code, pack] of Object.entries(HOME_COPY)) {
   if (MESSAGES[code]) Object.assign(MESSAGES[code], pack, CHROME[code]);
 }
