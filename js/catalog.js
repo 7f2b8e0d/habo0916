@@ -1,5 +1,5 @@
 import { PRODUCTS, imageSrc } from "./products.js";
-import { rememberedContact, whatsappHref } from "./contacts.js?v=icon";
+import { rememberedContact, whatsappHref } from "./contacts.js?v=lines";
 import { translate } from "./i18n.js";
 
 /** 一页展示的型号数。62 个型号大约六页，翻页比一次铺开更容易找。 */

@@ -1,4 +1,4 @@
-import { mountWhatsApp, rememberedContact, whatsappHref } from "./contacts.js?v=icon";
+import { mountWhatsApp, rememberedContact, whatsappHref } from "./contacts.js?v=lines";
 import { MESSAGES } from "./messages.js";
 import { PAGE_COPY } from "./page-copy.js";
 import { applyLanguage, chooseLanguage, fillLanguageSelect, resolveLanguage } from "./i18n.js";

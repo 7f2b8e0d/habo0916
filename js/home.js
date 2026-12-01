@@ -1,4 +1,4 @@
-import { mountWhatsApp } from "./contacts.js?v=icon";
+import { mountWhatsApp } from "./contacts.js?v=lines";
 import { MESSAGES } from "./messages.js";
 import { HOME_COPY } from "./home-copy.js";
 import {

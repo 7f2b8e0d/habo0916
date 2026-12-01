@@ -605,34 +605,64 @@ h3 {
   text-decoration: none;
 }
 
+.wa-contact,
+.wa-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.wa-contact li + li {
+  margin-top: 0;
+}
+
+.wa-prompt {
+  margin: 0;
+}
+
+.wa-line {
+  display: grid;
+  grid-template-columns: 30px max-content max-content;
+  align-items: center;
+  column-gap: 8px;
+  color: inherit;
+  text-decoration: none;
+}
+
 .wa-mark {
   display: inline-grid;
   place-items: center;
-  width: 58px;
-  height: 58px;
-  border-radius: 18px;
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
   background: #25d366;
-  box-shadow: 0 10px 22px rgba(18, 140, 71, 0.32);
   text-decoration: none;
-  transition: transform 160ms ease, box-shadow 160ms ease;
-}
-
-.wa-mark:hover {
-  transform: translateY(-3px) scale(1.05);
-  box-shadow: 0 16px 30px rgba(18, 140, 71, 0.42);
 }
 
 .wa-mark::before {
   content: "";
-  width: 32px;
-  height: 32px;
+  width: 16px;
+  height: 16px;
   background: #fff;
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M20.5 3.5A11 11 0 0 0 2.1 17.2L1 23l5.9-1.1A11 11 0 0 0 12 23a11 11 0 0 0 8.5-19.5zM12 21.2a9.1 9.1 0 0 1-4.6-1.3l-.3-.2-3.5.7.7-3.4-.2-.3A9.1 9.1 0 1 1 12 21.2zm5-6.8c-.3-.1-1.6-.8-1.8-.9s-.4-.1-.6.1-.7.9-.8 1-.3.2-.6.1a7.4 7.4 0 0 1-2.2-1.4 8.2 8.2 0 0 1-1.5-1.9c-.2-.3 0-.4.1-.6l.4-.5.3-.5a.5.5 0 0 0 0-.5c-.1-.1-.6-1.4-.8-1.9s-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.5 4 3.6 3.6 0 0 0 1.7.1 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z'/%3E%3C/svg%3E") center / contain no-repeat;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='black' d='M20.5 3.5A11 11 0 0 0 2.1 17.2L1 23l5.9-1.1A11 11 0 0 0 12 23a11 11 0 0 0 8.5-19.5zM12 21.2a9.1 9.1 0 0 1-4.6-1.3l-.3-.2-3.5.7.7-3.4-.2-.3A9.1 9.1 0 1 1 12 21.2zm5-6.8c-.3-.1-1.6-.8-1.8-.9s-.4-.1-.6.1-.7.9-.8 1-.3.2-.6.1a7.4 7.4 0 0 1-2.2-1.4 8.2 8.2 0 0 1-1.5-1.9c-.2-.3 0-.4.1-.6l.4-.5.3-.5a.5.5 0 0 0 0-.5c-.1-.1-.6-1.4-.8-1.9s-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.5 4 3.6 3.6 0 0 0 1.7.1 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
-.site-footer a.wa-mark:hover {
-  color: transparent;
+.site-footer .wa-prompt,
+.inquiry .wa-prompt {
+  color: var(--white);
+}
+
+.site-footer .wa-line,
+.inquiry .wa-line {
+  color: var(--white);
+}
+
+.site-footer .wa-num,
+.inquiry .wa-num {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
 }
 
 .wa-list a:hover {
@@ -800,6 +830,10 @@ html[lang="th"] .page-hero h1 {
 
 .site-footer li + li {
   margin-top: 6px;
+}
+
+.site-footer .wa-contact li + li {
+  margin-top: 0;
 }
 
 .site-footer .brand {

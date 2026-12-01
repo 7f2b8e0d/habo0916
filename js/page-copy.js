@@ -14,7 +14,7 @@ export const PAGE_COPY = {
     navQuality: "Quality",
     navAbout: "About Us",
     navContact: "Contact",
-    quote: "Get a Quote",
+    quote: "Get a Quote", waService: "Click to contact us",
     searchLabel: "Search",
     requestQuote: "Request a Quote",
     searchByModel: "Search by model",
@@ -103,7 +103,7 @@ export const PAGE_COPY = {
     navQuality: "品质",
     navAbout: "关于我们",
     navContact: "联系",
-    quote: "获取报价",
+    quote: "获取报价", waService: "点击联系客服",
     searchLabel: "搜索",
     requestQuote: "申请报价",
     searchByModel: "按型号搜索",
@@ -184,7 +184,7 @@ export const PAGE_COPY = {
   hi: {
     languageLabel: "भाषा", navLabel: "मुख्य नेविगेशन", skipContent: "सामग्री पर जाएँ", menu: "मेनू",
     navHome: "होम", navProducts: "उत्पाद", navApplications: "उपयोग", navQuality: "गुणवत्ता", navAbout: "हमारे बारे में", navContact: "संपर्क",
-    quote: "कोटेशन लें", searchLabel: "खोज", requestQuote: "कोटेशन माँगें", searchByModel: "मॉडल से खोजें", searchPlaceholder: "मॉडल नंबर खोजें",
+    quote: "कोटेशन लें", waService: "संपर्क करने के लिए क्लिक करें", searchLabel: "खोज", requestQuote: "कोटेशन माँगें", searchByModel: "मॉडल से खोजें", searchPlaceholder: "मॉडल नंबर खोजें",
     emptyCatalog: "इस नंबर से कोई मॉडल नहीं मिला।",
     footerBlurb: "थोक, सर्विस और OEM खरीदारों के लिए डीज़ल ईंधन इंजेक्टर और इंजेक्शन पंप।",
     cardInjector: "डीज़ल ईंधन इंजेक्टर", pumpsTitle: "डीज़ल इंजेक्शन पंप", nozzlesTitle: "इंजेक्टर नोज़ल", railTitle: "कॉमन रेल इंजेक्टर", allModels: "सभी मॉडल", company: "कंपनी",
@@ -234,7 +234,7 @@ export const PAGE_COPY = {
   es: {
     languageLabel: "Idioma", navLabel: "Principal", skipContent: "Saltar al contenido", menu: "Menú",
     navHome: "Inicio", navProducts: "Productos", navApplications: "Aplicaciones", navQuality: "Calidad", navAbout: "Nosotros", navContact: "Contacto",
-    quote: "Pedir cotización", searchLabel: "Buscar", requestQuote: "Solicitar cotización", searchByModel: "Buscar por modelo", searchPlaceholder: "Buscar un número de modelo",
+    quote: "Pedir cotización", waService: "Pulse para contactar", searchLabel: "Buscar", requestQuote: "Solicitar cotización", searchByModel: "Buscar por modelo", searchPlaceholder: "Buscar un número de modelo",
     emptyCatalog: "Ningún modelo coincide con ese número.",
     footerBlurb: "Inyectores y bombas de inyección diésel para mayoristas, servicio y compradores OEM.",
     cardInjector: "Inyectores diésel", pumpsTitle: "Bombas de inyección diésel", nozzlesTitle: "Toberas de inyector", railTitle: "Inyectores common rail", allModels: "Todos los modelos", company: "Empresa",
@@ -284,7 +284,7 @@ export const PAGE_COPY = {
   fr: {
     languageLabel: "Langue", navLabel: "Principal", skipContent: "Aller au contenu", menu: "Menu",
     navHome: "Accueil", navProducts: "Produits", navApplications: "Applications", navQuality: "Qualité", navAbout: "À propos", navContact: "Contact",
-    quote: "Demander un devis", searchLabel: "Rechercher", requestQuote: "Demander un devis", searchByModel: "Rechercher par modèle", searchPlaceholder: "Rechercher un numéro de modèle",
+    quote: "Demander un devis", waService: "Cliquez pour nous contacter", searchLabel: "Rechercher", requestQuote: "Demander un devis", searchByModel: "Rechercher par modèle", searchPlaceholder: "Rechercher un numéro de modèle",
     emptyCatalog: "Aucun modèle ne correspond à ce numéro.",
     footerBlurb: "Injecteurs et pompes d'injection diesel pour l'achat en gros, le service et les acheteurs OEM.",
     cardInjector: "Injecteurs diesel", pumpsTitle: "Pompes d'injection diesel", nozzlesTitle: "Buses d'injecteur", railTitle: "Injecteurs common rail", allModels: "Tous les modèles", company: "Société",
@@ -334,7 +334,7 @@ export const PAGE_COPY = {
   ar: {
     languageLabel: "اللغة", navLabel: "التنقل الرئيسي", skipContent: "تخطي إلى المحتوى", menu: "القائمة",
     navHome: "الرئيسية", navProducts: "المنتجات", navApplications: "التطبيقات", navQuality: "الجودة", navAbout: "من نحن", navContact: "اتصال",
-    quote: "اطلب عرض سعر", searchLabel: "بحث", requestQuote: "اطلب عرض سعر", searchByModel: "البحث برقم الطراز", searchPlaceholder: "ابحث عن رقم طراز",
+    quote: "اطلب عرض سعر", waService: "انقر للتواصل معنا", searchLabel: "بحث", requestQuote: "اطلب عرض سعر", searchByModel: "البحث برقم الطراز", searchPlaceholder: "ابحث عن رقم طراز",
     emptyCatalog: "لا يوجد طراز يطابق هذا الرقم.",
     footerBlurb: "حاقنات ومضخات حقن ديزل لعملاء الجملة والصيانة والمصنّعين.",
     cardInjector: "حاقنات وقود الديزل", pumpsTitle: "مضخات حقن الديزل", nozzlesTitle: "فوهات الحاقن", railTitle: "حاقنات السكة المشتركة", allModels: "كل الطرازات", company: "الشركة",
@@ -384,7 +384,7 @@ export const PAGE_COPY = {
   pt: {
     languageLabel: "Idioma", navLabel: "Principal", skipContent: "Ir para o conteúdo", menu: "Menu",
     navHome: "Início", navProducts: "Produtos", navApplications: "Aplicações", navQuality: "Qualidade", navAbout: "Sobre nós", navContact: "Contacto",
-    quote: "Pedir cotação", searchLabel: "Pesquisar", requestQuote: "Solicitar cotação", searchByModel: "Pesquisar por modelo", searchPlaceholder: "Pesquisar um número de modelo",
+    quote: "Pedir cotação", waService: "Clique para falar conosco", searchLabel: "Pesquisar", requestQuote: "Solicitar cotação", searchByModel: "Pesquisar por modelo", searchPlaceholder: "Pesquisar um número de modelo",
     emptyCatalog: "Nenhum modelo corresponde a esse número.",
     footerBlurb: "Injetores e bombas de injeção diesel para compra por grosso, assistência e compradores OEM.",
     cardInjector: "Injetores diesel", pumpsTitle: "Bombas de injeção diesel", nozzlesTitle: "Bicos injetores", railTitle: "Injetores common rail", allModels: "Todos os modelos", company: "Empresa",
@@ -434,7 +434,7 @@ export const PAGE_COPY = {
   ru: {
     languageLabel: "Язык", navLabel: "Основное меню", skipContent: "К содержанию", menu: "Меню",
     navHome: "Главная", navProducts: "Продукция", navApplications: "Применение", navQuality: "Качество", navAbout: "О нас", navContact: "Контакты",
-    quote: "Запросить цену", searchLabel: "Поиск", requestQuote: "Запросить цену", searchByModel: "Поиск по модели", searchPlaceholder: "Найти номер модели",
+    quote: "Запросить цену", waService: "Нажмите, чтобы связаться", searchLabel: "Поиск", requestQuote: "Запросить цену", searchByModel: "Поиск по модели", searchPlaceholder: "Найти номер модели",
     emptyCatalog: "Нет модели с таким номером.",
     footerBlurb: "Дизельные форсунки и ТНВД для опта, сервиса и OEM-покупателей.",
     cardInjector: "Дизельные форсунки", pumpsTitle: "Дизельные ТНВД", nozzlesTitle: "Распылители форсунок", railTitle: "Форсунки Common Rail", allModels: "Все модели", company: "Компания",
@@ -484,7 +484,7 @@ export const PAGE_COPY = {
   de: {
     languageLabel: "Sprache", navLabel: "Hauptnavigation", skipContent: "Zum Inhalt", menu: "Menü",
     navHome: "Start", navProducts: "Produkte", navApplications: "Anwendungen", navQuality: "Qualität", navAbout: "Über uns", navContact: "Kontakt",
-    quote: "Angebot anfragen", searchLabel: "Suchen", requestQuote: "Angebot anfordern", searchByModel: "Nach Modell suchen", searchPlaceholder: "Modellnummer suchen",
+    quote: "Angebot anfragen", waService: "Klicken, um uns zu kontaktieren", searchLabel: "Suchen", requestQuote: "Angebot anfordern", searchByModel: "Nach Modell suchen", searchPlaceholder: "Modellnummer suchen",
     emptyCatalog: "Kein Modell passt zu dieser Nummer.",
     footerBlurb: "Dieselinjektoren und Einspritzpumpen für Großhandel, Service und OEM-Kunden.",
     cardInjector: "Dieselinjektoren", pumpsTitle: "Diesel-Einspritzpumpen", nozzlesTitle: "Einspritzdüsen", railTitle: "Common-Rail-Injektoren", allModels: "Alle Modelle", company: "Unternehmen",
@@ -534,7 +534,7 @@ export const PAGE_COPY = {
   bn: {
     languageLabel: "ভাষা", navLabel: "প্রধান নেভিগেশন", skipContent: "মূল বিষয়ে যান", menu: "মেনু",
     navHome: "হোম", navProducts: "পণ্য", navApplications: "প্রয়োগ", navQuality: "গুণমান", navAbout: "আমাদের সম্পর্কে", navContact: "যোগাযোগ",
-    quote: "দাম জানুন", searchLabel: "খুঁজুন", requestQuote: "দাম চাইুন", searchByModel: "মডেল দিয়ে খুঁজুন", searchPlaceholder: "একটি মডেল নম্বর খুঁজুন",
+    quote: "দাম জানুন", waService: "যোগাযোগ করতে ক্লিক করুন", searchLabel: "খুঁজুন", requestQuote: "দাম চাইুন", searchByModel: "মডেল দিয়ে খুঁজুন", searchPlaceholder: "একটি মডেল নম্বর খুঁজুন",
     emptyCatalog: "এই নম্বরের কোনো মডেল নেই।",
     footerBlurb: "পাইকারি, সার্ভিস এবং OEM ক্রেতাদের জন্য ডিজেল ফুয়েল ইনজেক্টর ও ইনজেকশন পাম্প।",
     cardInjector: "ডিজেল ফুয়েল ইনজেক্টর", pumpsTitle: "ডিজেল ইনজেকশন পাম্প", nozzlesTitle: "ইনজেক্টর নজল", railTitle: "কমন রেল ইনজেক্টর", allModels: "সব মডেল", company: "কোম্পানি",
@@ -584,7 +584,7 @@ export const PAGE_COPY = {
   ur: {
     languageLabel: "زبان", navLabel: "مرکزی نیویگیشن", skipContent: "مواد پر جائیں", menu: "مینو",
     navHome: "ہوم", navProducts: "مصنوعات", navApplications: "استعمال", navQuality: "معیار", navAbout: "ہمارے بارے میں", navContact: "رابطہ",
-    quote: "قیمت مانگیں", searchLabel: "تلاش", requestQuote: "قیمت کی درخواست", searchByModel: "ماڈل سے تلاش", searchPlaceholder: "ماڈل نمبر تلاش کریں",
+    quote: "قیمت مانگیں", waService: "رابطے کے لیے کلک کریں", searchLabel: "تلاش", requestQuote: "قیمت کی درخواست", searchByModel: "ماڈل سے تلاش", searchPlaceholder: "ماڈل نمبر تلاش کریں",
     emptyCatalog: "اس نمبر سے کوئی ماڈل نہیں ملا۔",
     footerBlurb: "تھوک، سروس اور OEM خریداروں کے لیے ڈیزل فیول انجیکٹر اور انجیکشن پمپ۔",
     cardInjector: "ڈیزل فیول انجیکٹر", pumpsTitle: "ڈیزل انجیکشن پمپ", nozzlesTitle: "انجیکٹر نوزل", railTitle: "کامن ریل انجیکٹر", allModels: "تمام ماڈل", company: "کمپنی",
@@ -634,7 +634,7 @@ export const PAGE_COPY = {
   id: {
     languageLabel: "Bahasa", navLabel: "Utama", skipContent: "Langsung ke isi", menu: "Menu",
     navHome: "Beranda", navProducts: "Produk", navApplications: "Aplikasi", navQuality: "Mutu", navAbout: "Tentang kami", navContact: "Kontak",
-    quote: "Minta penawaran", searchLabel: "Cari", requestQuote: "Minta penawaran", searchByModel: "Cari menurut model", searchPlaceholder: "Cari nomor model",
+    quote: "Minta penawaran", waService: "Klik untuk menghubungi kami", searchLabel: "Cari", requestQuote: "Minta penawaran", searchByModel: "Cari menurut model", searchPlaceholder: "Cari nomor model",
     emptyCatalog: "Tidak ada model yang cocok dengan nomor itu.",
     footerBlurb: "Injektor dan pompa injeksi diesel untuk grosir, servis, dan pembeli OEM.",
     cardInjector: "Injektor bahan bakar diesel", pumpsTitle: "Pompa injeksi diesel", nozzlesTitle: "Nosel injektor", railTitle: "Injektor common rail", allModels: "Semua model", company: "Perusahaan",
@@ -684,7 +684,7 @@ export const PAGE_COPY = {
   ja: {
     languageLabel: "言語", navLabel: "メインメニュー", skipContent: "本文へ", menu: "メニュー",
     navHome: "ホーム", navProducts: "製品", navApplications: "用途", navQuality: "品質", navAbout: "会社情報", navContact: "お問い合わせ",
-    quote: "見積を依頼", searchLabel: "検索", requestQuote: "見積を依頼", searchByModel: "型式で検索", searchPlaceholder: "型式番号を検索",
+    quote: "見積を依頼", waService: "クリックして問い合わせ", searchLabel: "検索", requestQuote: "見積を依頼", searchByModel: "型式で検索", searchPlaceholder: "型式番号を検索",
     emptyCatalog: "その番号に一致する型式はありません。",
     footerBlurb: "卸売、整備、OEM向けのディーゼル燃料インジェクターと噴射ポンプ。",
     cardInjector: "ディーゼル燃料インジェクター", pumpsTitle: "ディーゼル噴射ポンプ", nozzlesTitle: "インジェクターノズル", railTitle: "コモンレールインジェクター", allModels: "すべての型式", company: "会社",
@@ -734,7 +734,7 @@ export const PAGE_COPY = {
   mr: {
     languageLabel: "भाषा", navLabel: "मुख्य नेव्हिगेशन", skipContent: "मजकुराकडे जा", menu: "मेनू",
     navHome: "मुख्यपृष्ठ", navProducts: "उत्पादने", navApplications: "वापर", navQuality: "गुणवत्ता", navAbout: "आमच्याबद्दल", navContact: "संपर्क",
-    quote: "भाव विचारा", searchLabel: "शोधा", requestQuote: "भाव मागा", searchByModel: "मॉडलने शोधा", searchPlaceholder: "मॉडल क्रमांक शोधा",
+    quote: "भाव विचारा", waService: "संपर्क करण्यासाठी क्लिक करा", searchLabel: "शोधा", requestQuote: "भाव मागा", searchByModel: "मॉडलने शोधा", searchPlaceholder: "मॉडल क्रमांक शोधा",
     emptyCatalog: "या क्रमांकाशी जुळणारे मॉडेल नाही.",
     footerBlurb: "घाऊक, सेवा आणि OEM खरेदीदारांसाठी डिझेल इंधन इंजेक्टर आणि इंजेक्शन पंप.",
     cardInjector: "डिझेल इंधन इंजेक्टर", pumpsTitle: "डिझेल इंजेक्शन पंप", nozzlesTitle: "इंजेक्टर नोझल", railTitle: "कॉमन रेल इंजेक्टर", allModels: "सर्व मॉडेल", company: "कंपनी",
@@ -784,7 +784,7 @@ export const PAGE_COPY = {
   te: {
     languageLabel: "భాష", navLabel: "ప్రధాన నావిగేషన్", skipContent: "విషయానికి వెళ్లండి", menu: "మెనూ",
     navHome: "హోమ్", navProducts: "ఉత్పత్తులు", navApplications: "అనువర్తనాలు", navQuality: "నాణ్యత", navAbout: "మా గురించి", navContact: "సంప్రదింపు",
-    quote: "కోట్ అడగండి", searchLabel: "వెతకండి", requestQuote: "కోట్ కోరండి", searchByModel: "మోడల్‌తో వెతకండి", searchPlaceholder: "మోడల్ నంబర్ వెతకండి",
+    quote: "కోట్ అడగండి", waService: "సంప్రదించడానికి క్లిక్ చేయండి", searchLabel: "వెతకండి", requestQuote: "కోట్ కోరండి", searchByModel: "మోడల్‌తో వెతకండి", searchPlaceholder: "మోడల్ నంబర్ వెతకండి",
     emptyCatalog: "ఆ నంబర్‌కు సరిపోయే మోడల్ లేదు.",
     footerBlurb: "టోకు, సర్వీస్ మరియు OEM కొనుగోలుదారుల కోసం డీజిల్ ఫ్యూయల్ ఇంజెక్టర్లు మరియు ఇంజెక్షన్ పంపులు.",
     cardInjector: "డీజిల్ ఫ్యూయల్ ఇంజెక్టర్లు", pumpsTitle: "డీజిల్ ఇంజెక్షన్ పంపులు", nozzlesTitle: "ఇంజెక్టర్ నాజిల్స్", railTitle: "కామన్ రైల్ ఇంజెక్టర్లు", allModels: "అన్ని మోడల్స్", company: "కంపెనీ",
@@ -834,7 +834,7 @@ export const PAGE_COPY = {
   tr: {
     languageLabel: "Dil", navLabel: "Ana menü", skipContent: "İçeriğe geç", menu: "Menü",
     navHome: "Ana sayfa", navProducts: "Ürünler", navApplications: "Uygulamalar", navQuality: "Kalite", navAbout: "Hakkımızda", navContact: "İletişim",
-    quote: "Fiyat iste", searchLabel: "Ara", requestQuote: "Fiyat iste", searchByModel: "Modele göre ara", searchPlaceholder: "Bir model numarası ara",
+    quote: "Fiyat iste", waService: "İletişim için tıklayın", searchLabel: "Ara", requestQuote: "Fiyat iste", searchByModel: "Modele göre ara", searchPlaceholder: "Bir model numarası ara",
     emptyCatalog: "Bu numarayla eşleşen model yok.",
     footerBlurb: "Toptan, servis ve OEM alıcıları için dizel yakıt enjektörleri ve enjeksiyon pompaları.",
     cardInjector: "Dizel yakıt enjektörleri", pumpsTitle: "Dizel enjeksiyon pompaları", nozzlesTitle: "Enjektör memeleri", railTitle: "Common rail enjektörler", allModels: "Tüm modeller", company: "Şirket",
@@ -884,7 +884,7 @@ export const PAGE_COPY = {
   ta: {
     languageLabel: "மொழி", navLabel: "முதன்மை வழிசெலுத்தல்", skipContent: "உள்ளடக்கத்திற்குச் செல்", menu: "பட்டி",
     navHome: "முகப்பு", navProducts: "தயாரிப்புகள்", navApplications: "பயன்பாடு", navQuality: "தரம்", navAbout: "எங்களைப் பற்றி", navContact: "தொடர்பு",
-    quote: "விலை கேளுங்கள்", searchLabel: "தேடு", requestQuote: "விலை கோருங்கள்", searchByModel: "மாதிரியால் தேடு", searchPlaceholder: "ஒரு மாதிரி எண்ணைத் தேடு",
+    quote: "விலை கேளுங்கள்", waService: "தொடர்பு கொள்ள கிளிக் செய்யுங்கள்", searchLabel: "தேடு", requestQuote: "விலை கோருங்கள்", searchByModel: "மாதிரியால் தேடு", searchPlaceholder: "ஒரு மாதிரி எண்ணைத் தேடு",
     emptyCatalog: "அந்த எண்ணுக்குப் பொருந்தும் மாதிரி இல்லை.",
     footerBlurb: "மொத்த விற்பனை, சேவை மற்றும் OEM வாங்குபவர்களுக்கான டீசல் எரிபொருள் இன்ஜெக்டர்களும் ஊசி பம்புகளும்.",
     cardInjector: "டீசல் எரிபொருள் இன்ஜெக்டர்கள்", pumpsTitle: "டீசல் ஊசி பம்புகள்", nozzlesTitle: "இன்ஜெக்டர் நாசில்கள்", railTitle: "காமன் ரெயில் இன்ஜெக்டர்கள்", allModels: "அனைத்து மாதிரிகள்", company: "நிறுவனம்",
@@ -934,7 +934,7 @@ export const PAGE_COPY = {
   vi: {
     languageLabel: "Ngôn ngữ", navLabel: "Điều hướng chính", skipContent: "Tới nội dung", menu: "Menu",
     navHome: "Trang chủ", navProducts: "Sản phẩm", navApplications: "Ứng dụng", navQuality: "Chất lượng", navAbout: "Về chúng tôi", navContact: "Liên hệ",
-    quote: "Xin báo giá", searchLabel: "Tìm", requestQuote: "Yêu cầu báo giá", searchByModel: "Tìm theo mã", searchPlaceholder: "Tìm một mã sản phẩm",
+    quote: "Xin báo giá", waService: "Nhấn để liên hệ", searchLabel: "Tìm", requestQuote: "Yêu cầu báo giá", searchByModel: "Tìm theo mã", searchPlaceholder: "Tìm một mã sản phẩm",
     emptyCatalog: "Không có mã nào khớp với số này.",
     footerBlurb: "Kim phun và bơm cao áp diesel cho khách sỉ, dịch vụ và OEM.",
     cardInjector: "Kim phun diesel", pumpsTitle: "Bơm cao áp diesel", nozzlesTitle: "Vòi phun", railTitle: "Kim phun common rail", allModels: "Tất cả mã", company: "Công ty",
@@ -984,7 +984,7 @@ export const PAGE_COPY = {
   ko: {
     languageLabel: "언어", navLabel: "기본 메뉴", skipContent: "본문으로", menu: "메뉴",
     navHome: "홈", navProducts: "제품", navApplications: "적용", navQuality: "품질", navAbout: "회사 소개", navContact: "문의",
-    quote: "견적 요청", searchLabel: "검색", requestQuote: "견적 요청", searchByModel: "형번으로 검색", searchPlaceholder: "형번 검색",
+    quote: "견적 요청", waService: "클릭하여 문의", searchLabel: "검색", requestQuote: "견적 요청", searchByModel: "형번으로 검색", searchPlaceholder: "형번 검색",
     emptyCatalog: "그 번호와 맞는 형번이 없습니다.",
     footerBlurb: "도매, 정비, OEM 구매자를 위한 디젤 연료 인젝터와 분사 펌프.",
     cardInjector: "디젤 연료 인젝터", pumpsTitle: "디젤 분사 펌프", nozzlesTitle: "인젝터 노즐", railTitle: "커먼레일 인젝터", allModels: "전체 형번", company: "회사",
@@ -1034,7 +1034,7 @@ export const PAGE_COPY = {
   fa: {
     languageLabel: "زبان", navLabel: "ناوبری اصلی", skipContent: "رفتن به محتوا", menu: "منو",
     navHome: "خانه", navProducts: "محصولات", navApplications: "کاربردها", navQuality: "کیفیت", navAbout: "درباره ما", navContact: "تماس",
-    quote: "درخواست قیمت", searchLabel: "جستجو", requestQuote: "درخواست قیمت", searchByModel: "جستجو با مدل", searchPlaceholder: "یک شماره مدل جستجو کنید",
+    quote: "درخواست قیمت", waService: "برای تماس کلیک کنید", searchLabel: "جستجو", requestQuote: "درخواست قیمت", searchByModel: "جستجو با مدل", searchPlaceholder: "یک شماره مدل جستجو کنید",
     emptyCatalog: "مدلی با این شماره پیدا نشد.",
     footerBlurb: "انژکتور و پمپ انژکتور دیزل برای خرید عمده، خدمات و خریداران OEM.",
     cardInjector: "انژکتورهای سوخت دیزل", pumpsTitle: "پمپ‌های انژکتور دیزل", nozzlesTitle: "نازل انژکتور", railTitle: "انژکتورهای کامن‌ریل", allModels: "همه مدل‌ها", company: "شرکت",
@@ -1084,7 +1084,7 @@ export const PAGE_COPY = {
   it: {
     languageLabel: "Lingua", navLabel: "Principale", skipContent: "Vai al contenuto", menu: "Menu",
     navHome: "Home", navProducts: "Prodotti", navApplications: "Applicazioni", navQuality: "Qualità", navAbout: "Chi siamo", navContact: "Contatti",
-    quote: "Chiedi un preventivo", searchLabel: "Cerca", requestQuote: "Richiedi un preventivo", searchByModel: "Cerca per modello", searchPlaceholder: "Cerca un numero di modello",
+    quote: "Chiedi un preventivo", waService: "Clicca per contattarci", searchLabel: "Cerca", requestQuote: "Richiedi un preventivo", searchByModel: "Cerca per modello", searchPlaceholder: "Cerca un numero di modello",
     emptyCatalog: "Nessun modello corrisponde a questo numero.",
     footerBlurb: "Iniettori e pompe di iniezione diesel per ingrosso, assistenza e acquirenti OEM.",
     cardInjector: "Iniettori diesel", pumpsTitle: "Pompe di iniezione diesel", nozzlesTitle: "Ugelli iniettore", railTitle: "Iniettori common rail", allModels: "Tutti i modelli", company: "Azienda",
@@ -1134,7 +1134,7 @@ export const PAGE_COPY = {
   th: {
     languageLabel: "ภาษา", navLabel: "เมนูหลัก", skipContent: "ข้ามไปเนื้อหา", menu: "เมนู",
     navHome: "หน้าแรก", navProducts: "ผลิตภัณฑ์", navApplications: "การใช้งาน", navQuality: "คุณภาพ", navAbout: "เกี่ยวกับเรา", navContact: "ติดต่อ",
-    quote: "ขอใบเสนอราคา", searchLabel: "ค้นหา", requestQuote: "ขอใบเสนอราคา", searchByModel: "ค้นหาตามรุ่น", searchPlaceholder: "ค้นหาหมายเลขรุ่น",
+    quote: "ขอใบเสนอราคา", waService: "คลิกเพื่อติดต่อ", searchLabel: "ค้นหา", requestQuote: "ขอใบเสนอราคา", searchByModel: "ค้นหาตามรุ่น", searchPlaceholder: "ค้นหาหมายเลขรุ่น",
     emptyCatalog: "ไม่มีรุ่นที่ตรงกับหมายเลขนี้",
     footerBlurb: "หัวฉีดและปั๊มฉีดดีเซลสำหรับผู้ซื้อส่ง ศูนย์บริการ และ OEM",
     cardInjector: "หัวฉีดดีเซล", pumpsTitle: "ปั๊มฉีดดีเซล", nozzlesTitle: "หัวฉีด", railTitle: "หัวฉีดคอมมอนเรล", allModels: "ทุกรุ่น", company: "บริษัท",
@@ -1184,7 +1184,7 @@ export const PAGE_COPY = {
   pl: {
     languageLabel: "Język", navLabel: "Menu główne", skipContent: "Przejdź do treści", menu: "Menu",
     navHome: "Start", navProducts: "Produkty", navApplications: "Zastosowania", navQuality: "Jakość", navAbout: "O nas", navContact: "Kontakt",
-    quote: "Poproś o wycenę", searchLabel: "Szukaj", requestQuote: "Poproś o wycenę", searchByModel: "Szukaj po modelu", searchPlaceholder: "Szukaj numeru modelu",
+    quote: "Poproś o wycenę", waService: "Kliknij, aby się skontaktować", searchLabel: "Szukaj", requestQuote: "Poproś o wycenę", searchByModel: "Szukaj po modelu", searchPlaceholder: "Szukaj numeru modelu",
     emptyCatalog: "Żaden model nie pasuje do tego numeru.",
     footerBlurb: "Wtryskiwacze i pompy wtryskowe diesla dla hurtu, serwisu i odbiorców OEM.",
     cardInjector: "Wtryskiwacze diesla", pumpsTitle: "Pompy wtryskowe diesla", nozzlesTitle: "Rozpylacze", railTitle: "Wtryskiwacze common rail", allModels: "Wszystkie modele", company: "Firma",
@@ -1234,7 +1234,7 @@ export const PAGE_COPY = {
   uk: {
     languageLabel: "Мова", navLabel: "Головне меню", skipContent: "До вмісту", menu: "Меню",
     navHome: "Головна", navProducts: "Продукція", navApplications: "Застосування", navQuality: "Якість", navAbout: "Про нас", navContact: "Контакти",
-    quote: "Запитати ціну", searchLabel: "Пошук", requestQuote: "Запитати ціну", searchByModel: "Пошук за моделлю", searchPlaceholder: "Шукати номер моделі",
+    quote: "Запитати ціну", waService: "Натисніть, щоб зв'язатися", searchLabel: "Пошук", requestQuote: "Запитати ціну", searchByModel: "Пошук за моделлю", searchPlaceholder: "Шукати номер моделі",
     emptyCatalog: "Немає моделі з таким номером.",
     footerBlurb: "Дизельні форсунки та ПНВТ для гурту, сервісу й OEM-покупців.",
     cardInjector: "Дизельні форсунки", pumpsTitle: "Дизельні ПНВТ", nozzlesTitle: "Розпилювачі форсунок", railTitle: "Форсунки Common Rail", allModels: "Усі моделі", company: "Компанія",
@@ -1284,7 +1284,7 @@ export const PAGE_COPY = {
   fil: {
     languageLabel: "Wika", navLabel: "Pangunahing menu", skipContent: "Lumaktaw sa nilalaman", menu: "Menu",
     navHome: "Home", navProducts: "Mga produkto", navApplications: "Mga gamit", navQuality: "Kalidad", navAbout: "Tungkol sa amin", navContact: "Makipag-ugnayan",
-    quote: "Humingi ng presyo", searchLabel: "Hanapin", requestQuote: "Humiling ng presyo", searchByModel: "Hanapin ayon sa modelo", searchPlaceholder: "Maghanap ng numero ng modelo",
+    quote: "Humingi ng presyo", waService: "I-click para makipag-ugnayan", searchLabel: "Hanapin", requestQuote: "Humiling ng presyo", searchByModel: "Hanapin ayon sa modelo", searchPlaceholder: "Maghanap ng numero ng modelo",
     emptyCatalog: "Walang modelong tumutugma sa numerong iyan.",
     footerBlurb: "Mga diesel fuel injector at injection pump para sa bultuhang benta, serbisyo, at mga OEM na mamimili.",
     cardInjector: "Mga diesel fuel injector", pumpsTitle: "Mga diesel injection pump", nozzlesTitle: "Injector nozzle", railTitle: "Common rail injector", allModels: "Lahat ng modelo", company: "Kumpanya",
